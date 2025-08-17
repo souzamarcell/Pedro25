@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedro</title>
+
+    <!-- Importando fontes e estilos -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- Import Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,500;0,600;0,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome (ícones) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Link Swiper's CSS -->
+    <!-- <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    /> -->
+  </head>
+  <body>
+    <div class="main-container">
+      <!-- Menu and Profile -->
+      <div class="menu-profile">
+        <header>
+          <nav>
+            <!-- dark-light-btn -->
+            <button class="dark-light-btn bg-gredient">
+              <i class="fa-regular fa-sun"></i>
+            </button>
+            <!--menu-->
+            <ul>
+              <!-- about -->
+              <li>
+                <a href="#about-us" data-label="About" class="active"
+                  ><i class="fa-solid fa-address-book"></i>
+                </a>
+              </li>
+              <!-- skill -->
+              <li>
+                <a href="#skills" data-label="Skills"
+                  ><i class="fa-solid fa-layer-group"></i>
+                </a>
+              </li>
+              <!-- service -->
+              <li>
+                <a href="#services" data-label="Services"
+                  ><i class="fa-solid fa-screwdriver-wrench"></i>
+                </a>
+              </li>
+              <!-- pricing -->
+              <li>
+                <a href="#pricing" data-label="Pricing"
+                  ><i class="fa-solid fa-dollar-sign"></i>
+                </a>
+              </li>
+              <!-- projects -->
+              <li>
+                <a href="#projects" data-label="Projects"
+                  ><i class="fa-solid fa-briefcase"></i>
+                </a>
+              </li>
+              <!-- Education and work (Resume) -->
+              <li>
+                <a href="#edu-work" data-label="Resume"
+                  ><i class="fa-solid fa-file-lines"></i>
+                </a>
+              </li>
+              <!-- clients -->
+              <li>
+                <a href="#testimonials" data-label="Clients"
+                  ><i class="fa-regular fa-comment-dots"></i>
+                </a>
+              </li>
+              <!-- contact -->
+              <li>
+                <a href="#contact" data-label="Contact"
+                  ><i class="fa-solid fa-paper-plane"></i>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </header>
+        <!-- profile -->
+        <div class="profile-container">
+          <div class="user-profile bg-gredient">
+            <!-- profile-box  -->
+            <div class="user-profile-container">
+              <!-- img -->
+              <div class="user-profile-img">
+                <img src="images/profile.jpg" alt="Profile" />
+              </div>
+              <!-- text -->
+              <div class="user-profile-text">
+                <span>Desenvolvedor Web</span>
+                <h1>Pedro Souza</h1>
+                <!-- Social -->
+                <div class="profile-social-container">
+                  <a
+                    href="https://linkedin.com/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <i class="fa-brands fa-linkedin"></i>
+                  </a>
+                  <a href="https://github.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                  <a href="https://twitter.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-twitter"></i>
+                  </a>
+                  <a href="https://reddit.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-reddit-alien"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- btns -->
+            <div class="user-profile-btns">
+              <a
+                href="cv/Pedro_cv_2025.pdf"
+                download="Pedro-CV-2025"
+                target="_blank"
+                >Download CV</a
+              >
+              <a href="cv/Pedro_cv_2025.pdf" download="">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- All-content -->
+      <div class="all-content">
+        <!-- About-us -->
+        <section id="about-us" class="section-container">
+          <h3>Hello, I'm <span id="role"> Web Developer </span></h3>
+          <h1>
+            Senior Website Developer and &nbsp;<span> Data Scientist </span
+            >&nbsp; Based in São Paulo, Brazil.
+          </h1>
+          <p>
+            Have worked in a variety of positions, including key developer,
+            solution designer, and data architect. Strong engineering background
+            combined with closely working with business customers.
+          </p>
+          <!-- projects completed numbers -->
+          <div class="project-container-about">
+            <!--box-->
+            <div class="project-container-box">
+              <span>96</span>
+              <strong>Completed Projects</strong>
+            </div>
+            <!--box-->
+            <div class="project-container-box">
+              <span>8</span>
+              <strong>Years of Experience</strong>
+            </div>
+            <!--box-->
+            <div class="project-container-box">
+              <span>10+</span>
+              <strong>Awards Winning</strong>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section-container">
+          <!--heading-->
+          <div class="section-heading">
+            <span>
+              <i class="fa-solid fa-layer-group"></i>
+              Technical Skills
+            </span>
+            <h3>Technologies</h3>
+          </div>
+
+          <!-- Container -->
+          <div class="skill-box-container">
+            <!-- Python -->
+            <div class="skill-box bg-gredient">
+              <!-- heading -->
+              <div class="skill-box-content">
+                <i class="fa-brands fa-python"></i>
+                <span>Python</span>
+              </div>
+              <!-- Bar -->
+              <div class="skill-box-bar">
+                <span style="width: 80%"></span>
+              </div>
+              <!-- percentage -->
+              <span class="skill-box-percentage">80%</span>
+            </div>
+            <!-- ReactJS -->
+            <div class="skill-box bg-gredient">
+              <!-- heading -->
+              <div class="skill-box-content">
+                <i class="fa-brands fa-react"></i>
+                <span>ReactJS</span>
+              </div>
+              <!-- Bar -->
+              <div class="skill-box-bar">
+                <span style="width: 90%"></span>
+              </div>
+              <!-- percentage -->
+              <span class="skill-box-percentage">90%</span>
+            </div>
+            <!-- NodeJS -->
+            <div class="skill-box bg-gredient">
+              <!-- heading -->
+              <div class="skill-box-content">
+                <i class="fa-brands fa-node-js"></i>
+                <span>NodeJS</span>
+              </div>
+              <!-- Bar -->
+              <div class="skill-box-bar">
+                <span style="width: 85%"></span>
+              </div>
+              <!-- percentage -->
+              <span class="skill-box-percentage">85%</span>
+            </div>
+            <!-- Html & css -->
+            <div class="skill-box bg-gredient">
+              <!-- heading -->
+              <div class="skill-box-content">
+                <i class="fa-brands fa-html5"></i>
+                <span>HTML & CSS</span>
+              </div>
+              <!-- Bar -->
+              <div class="skill-box-bar">
+                <span style="width: 95%"></span>
+              </div>
+              <!-- percentage -->
+              <span class="skill-box-percentage">95%</span>
+            </div>
+            <!-- MySql -->
+            <div class="skill-box bg-gredient">
+              <!-- heading -->
+              <div class="skill-box-content">
+                <i class="fa-solid fa-database"></i>
+                <span>MySql</span>
+              </div>
+              <!-- Bar -->
+              <div class="skill-box-bar">
+                <span style="width: 70%"></span>
+              </div>
+              <!-- percentage -->
+              <span class="skill-box-percentage">70%</span>
+            </div>
+            <!-- MongoDB -->
+            <div class="skill-box bg-gredient">
+              <!-- heading -->
+              <div class="skill-box-content">
+                <i class="fa-solid fa-leaf"></i>
+                <span>MongoDB</span>
+              </div>
+              <!-- Bar -->
+              <div class="skill-box-bar">
+                <span style="width: 70%"></span>
+              </div>
+              <!-- percentage -->
+              <span class="skill-box-percentage">70%</span>
+            </div>
+          </div>
+          <!-- message -->
+          <p class="service-message">
+            Contact us For Need Any Help And Services
+            <a href="#">Let's get started</a>
+          </p>
+        </section>
+
+        <!-- service -->
+        <section id="services" class="section-container">
+          <!--heading-->
+          <div class="section-heading">
+            <span>
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              Our Services
+            </span>
+            <h3>What Services I Provide ?</h3>
+          </div>
+
+          <!-- container -->
+          <div class="service-container">
+            <!-- box  -->
+            <div class="service-box bg-gredient">
+              <!-- heading -->
+              <div class="service-box-heading">
+                <!-- icon -->
+                <div class="service-box-icon">
+                  <img src="images/graphic.png" alt="graphic" />
+                </div>
+                <!-- text -->
+                <div class="service-box-heading-text">
+                  <span>2 Developers</span>
+                  <strong>Graphic designer</strong>
+                </div>
+              </div>
+              <!-- details -->
+              <p class="service-box-details">
+                Data models in SAP PowerDesigner ETL process design &
+                implementation Apache Airflow / AWS / Python.
+              </p>
+              <!-- link -->
+              <a href="#">get started</a>
+            </div>
+            <!-- box  -->
+            <div class="service-box bg-gredient">
+              <!-- heading -->
+              <div class="service-box-heading">
+                <!-- icon -->
+                <div class="service-box-icon">
+                  <img src="images/web.png" alt="web" />
+                </div>
+                <!-- text -->
+                <div class="service-box-heading-text">
+                  <span>4 Developers</span>
+                  <strong>Web Developer</strong>
+                </div>
+              </div>
+              <!-- details -->
+              <p class="service-box-details">
+                ETL pipelines according to the DWH design and architecture
+                Synapse, Databricks, Azure DevOps.
+              </p>
+              <!-- link -->
+              <a href="#">get started</a>
+            </div>
+            <!-- box  -->
+            <div class="service-box bg-gredient">
+              <!-- heading -->
+              <div class="service-box-heading">
+                <!-- icon -->
+                <div class="service-box-icon">
+                  <img src="images/tech.png" alt="tech" />
+                </div>
+                <!-- text -->
+                <div class="service-box-heading-text">
+                  <span>3 Developers</span>
+                  <strong>Technical Architect</strong>
+                </div>
+              </div>
+              <!-- details -->
+              <p class="service-box-details">
+                Detailed data workflow description, solution design and
+                architecture, technical requirements specification.
+              </p>
+              <!-- link -->
+              <a href="#">get started</a>
+            </div>
+            <!-- box  -->
+            <div class="service-box bg-gredient">
+              <!-- heading -->
+              <div class="service-box-heading">
+                <!-- icon -->
+                <div class="service-box-icon">
+                  <img src="images/devops.png" alt="devops" />
+                </div>
+                <!-- text -->
+                <div class="service-box-heading-text">
+                  <span>4 Developers</span>
+                  <strong>Devops</strong>
+                </div>
+              </div>
+              <!-- details -->
+              <p class="service-box-details">
+                Detailed data workflow description, solution design and
+                architecture, technical requirements specification.
+              </p>
+              <!-- link -->
+              <a href="#">get started</a>
+            </div>
+          </div>
+
+          <!--message-->
+          <p class="service-message">
+            Contact Us For Need Any Help And Services
+            <a href="#">Let's get Started</a>
+          </p>
+        </section>
+
+        <!-- pricing -->
+        <section id="pricing" class="section-container">
+          <!--heading-->
+          <div class="section-heading">
+            <span>
+              <i class="fa-solid fa-dollar-sign"></i>
+              Pricing
+            </span>
+            <h3>Amazing Pricing For Your Projects</h3>
+          </div>
+
+          <!-- plan-container -->
+          <div class="plan-container">
+            <!-- box 1 -->
+            <div class="plan-box bg-gredient">
+              <span class="plan-name">Basic</span>
+              <span class="price">$400</span>
+              <a href="#">Order Now</a>
+              <ul class="pricing-box-feature">
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Create data models is SAP PowerDesigner.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Preparation and participation in POCs and demos.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Development and implementation of E TL pipelines.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- box 2 -->
+            <div class="plan-box bg-gredient">
+              <span class="plan-name">Pro</span>
+              <span class="price">$800</span>
+              <a href="#">Order Now</a>
+              <ul class="pricing-box-feature">
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Create data models is SAP PowerDesigner.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Preparation and participation in POCs and demos.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Development and implementation of E TL pipelines.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Preparation and participation in POCs and demos.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Development and implementation of ETL pipelines.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- box 3 -->
+            <div class="plan-box bg-gredient">
+              <span class="plan-name">Premium</span>
+              <span class="price">$1.400</span>
+              <a href="#">Order Now</a>
+              <ul class="pricing-box-feature">
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Create data models is SAP PowerDesigner.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Preparation and participation in POCs and demos.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Development and implementation of E TL pipelines.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Create data models in SAP PowerDesigner.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Preparation and participation in POCs and demos.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Development and implementation of ETL pipelines.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- box 4-->
+            <div class="plan-box bg-gredient">
+              <span class="plan-name">Ultimate</span>
+              <span class="price">$3.000</span>
+              <a href="#">Order Now</a>
+              <ul class="pricing-box-feature">
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Create data models is SAP PowerDesigner.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Preparation and participation in POCs and demos.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Development and implementation of E TL pipelines.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Create data models in SAP PowerDesigner.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Preparation and participation in POCs and demos.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Development and implementation of ETL pipelines.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Create data models in SAP PowerDesigner.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- projects -->
+        <section id="projects" class="section-container">
+          <!--heading-->
+          <div class="section-heading">
+            <span>
+              <i class="fa-solid fa-briefcase"></i>
+              Projects
+            </span>
+            <h3>Explore portfolio By Technology</h3>
+          </div>
+
+          <!-- filter -->
+          <ul class="project-list">
+            <li class="active" data-filter="all">All</li>
+            <li data-filter="ReactJS">ReactJS</li>
+            <li data-filter="Figma">Figma</li>
+            <li data-filter="Dashboard">Dashboard</li>
+          </ul>
+
+          <!-- Container -->
+          <div class="project-container">
+            <!-- Project Box 1 -->
+            <a href="#" class="project-box" data-category="ReactJS">
+              <!-- img -->
+              <div class="project-box-img">
+                <img src="images/p2.jpg" alt="project" />
+              </div>
+              <!-- Text -->
+              <div class="project-box-text-container">
+                <!-- detail -->
+                <div class="project-box-text">
+                  <strong>Business Company Website</strong>
+                  <span>ReactJS</span>
+                </div>
+                <!-- link-icon -->
+                <div class="project-box-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+              </div>
+            </a>
+            <!-- Project Box 2 -->
+            <a href="#" class="project-box" data-category="Figma">
+              <!-- img -->
+              <div class="project-box-img">
+                <img src="images/p3.jpg" alt="project" />
+              </div>
+              <!-- Text -->
+              <div class="project-box-text-container">
+                <!-- detail -->
+                <div class="project-box-text">
+                  <strong>Figma App Design</strong>
+                  <span>Figma</span>
+                </div>
+                <!-- link-icon -->
+                <div class="project-box-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+              </div>
+            </a>
+            <!-- Project Box 3 -->
+            <a href="#" class="project-box" data-category="Dashboard">
+              <!-- img -->
+              <div class="project-box-img">
+                <img src="images/p1.jpg" alt="project" />
+              </div>
+              <!-- Text -->
+              <div class="project-box-text-container">
+                <!-- detail -->
+                <div class="project-box-text">
+                  <strong>Dashboard of the Website</strong>
+                  <span>Dashboard</span>
+                </div>
+                <!-- link-icon -->
+                <div class="project-box-btn">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- work and education -->
+        <section id="edu-work" class="section-container">
+          <!--heading-->
+          <div class="section-heading">
+            <span>
+              <i class="fa-regular fa-file-lines"></i>
+              Resume
+            </span>
+            <h3>Work Experience & Education</h3>
+          </div>
+          <!-- Container -->
+          <div class="edu-work-container">
+            <!-- education -->
+            <div class="edu-container">
+              <span class="edu-work-label">
+                <i class="fa-solid fa-building-columns"></i>
+                Education
+              </span>
+
+              <!-- box-container education -->
+              <div class="edu-work-box-container">
+                <!-- box education 1 -->
+                <div class="edu-work-box">
+                  <span class="edu-work-year">2018 - 2022</span>
+                  <strong>BS in Software Engineering</strong>
+                  <span class="edu-work-location">Carson, USA</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Eligendi nemo, suscipit unde dolore iure nobis repellat,
+                    cupiditate nihil harum eos consequuntur aspernatur molestias
+                    a facilis ratione quo, doloribus cum culpa.
+                  </p>
+                </div>
+                <!-- box education 2 -->
+                <div class="edu-work-box">
+                  <span class="edu-work-year">2018 - 2022</span>
+                  <strong>BS in Software Engineering</strong>
+                  <span class="edu-work-location">Carson, USA</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Eligendi nemo, suscipit unde dolore iure nobis repellat,
+                    cupiditate nihil harum eos consequuntur aspernatur molestias
+                    a facilis ratione quo, doloribus cum culpa.
+                  </p>
+                </div>
+                <!-- box education 3 -->
+                <div class="edu-work-box">
+                  <span class="edu-work-year">2018 - 2022</span>
+                  <strong>BS in Software Engineering</strong>
+                  <span class="edu-work-location">Carson, USA</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Eligendi nemo, suscipit unde dolore iure nobis repellat,
+                    cupiditate nihil harum eos consequuntur aspernatur molestias
+                    a facilis ratione quo, doloribus cum culpa.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- work -->
+            <div class="work-container">
+              <span class="edu-work-label">
+                <i class="fa-solid fa-briefcase"></i>
+                work
+              </span>
+
+              <!-- box-container work -->
+              <div class="edu-work-box-container">
+                <!-- box work 1 -->
+                <div class="edu-work-box">
+                  <span class="edu-work-year">2018 - 2022</span>
+                  <strong>BS in Software Engineering</strong>
+                  <span class="edu-work-location">Carson, USA</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Eligendi nemo, suscipit unde dolore iure nobis repellat,
+                    cupiditate nihil harum eos consequuntur aspernatur molestias
+                    a facilis ratione quo, doloribus cum culpa.
+                  </p>
+                </div>
+                <!-- box work 2 -->
+                <div class="edu-work-box">
+                  <span class="edu-work-year">2018 - 2022</span>
+                  <strong>BS in Software Engineering</strong>
+                  <span class="edu-work-location">Carson, USA</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Eligendi nemo, suscipit unde dolore iure nobis repellat,
+                    cupiditate nihil harum eos consequuntur aspernatur molestias
+                    a facilis ratione quo, doloribus cum culpa.
+                  </p>
+                </div>
+                <!-- box work 3 -->
+                <div class="edu-work-box">
+                  <span class="edu-work-year">2018 - 2022</span>
+                  <strong>BS in Software Engineering</strong>
+                  <span class="edu-work-location">Carson, USA</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Eligendi nemo, suscipit unde dolore iure nobis repellat,
+                    cupiditate nihil harum eos consequuntur aspernatur molestias
+                    a facilis ratione quo, doloribus cum culpa.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- clients -->
+        <section id="testimonials" class="section-container">
+          <!--heading-->
+          <div class="section-heading">
+            <span>
+              <i class="fa-regular fa-comment-dots"></i>
+              Testimonials
+            </span>
+            <h3>Here's what my clients say</h3>
+          </div>
+
+          <!-- container -->
+          <div class="testimonials-container">
+            <!-- box -->
+            <div class="testimonials-box bg-gredient">
+              <!-- review -->
+              <div class="testimonials-reviews">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Commodi voluptatibus distinctio quam. Facilis eaque maxime
+                repellat. Dolorum harum impedit distinctio dolore modi rerum
+                consequuntur, obcaecati, enim alias maxime, omnis unde.
+              </p>
+              <div class="client-profile">
+                <div class="client-profile-img">
+                  <img src="images/c1.jpg" alt="client" />
+                </div>
+                <!-- text -->
+                <div class="client-profile-text">
+                  <strong>Clayton Ayers</strong>
+                  <span>CEO, Abc.co</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--message-->
+          <p class="testimonials-message">
+            More than
+            <span>200+ companies</span>
+            trusted us worldwide.
+          </p>
+
+          <!-- client-logos -->
+          <div class="client-logos">
+            <img src="images/b1.png" alt="logos" />
+            <img src="images/b2.png" alt="logos" />
+            <img src="images/b3.png" alt="logos" />
+            <img src="images/b4.png" alt="logos" />
+            <img src="images/b5.png" alt="logos" />
+            <img src="images/b6.png" alt="logos" />
+          </div>
+        </section>
+
+        <!-- contact -->
+        <section id="contact" class="section-container">
+          <!--heading-->
+          <div class="section-heading">
+            <span>
+              <i class="fa-solid fa-paper-plane"></i>
+              Contact
+            </span>
+            <h3>Let's Get In Touch!</h3>
+          </div>
+
+          <!-- container -->
+          <div class="contact-box-container">
+            <!-- box Phone -->
+            <div class="contact-box bg-gredient">
+              <!-- icon -->
+              <div class="contact-box-icon">
+                <i class="fa-solid fa-address-book"> </i>
+                <strong>Phone</strong>
+              </div>
+              <!-- detail -->
+              <span>+1 234 2344 90</span>
+            </div>
+            <!-- box Address -->
+            <div class="contact-box bg-gredient">
+              <!-- icon -->
+              <div class="contact-box-icon">
+                <i class="fa-solid fa-envelope"> </i>
+                <strong>Address</strong>
+              </div>
+              <!-- detail -->
+              <span>fsouza.pedro@gmail.com</span>
+            </div>
+            <!-- box Address -->
+            <div class="contact-box bg-gredient contact-box-location">
+              <!-- icon -->
+              <div class="contact-box-icon">
+                <i class="fa-solid fa-map-location-dot"> </i>
+                <strong>Location</strong>
+              </div>
+              <!-- detail -->
+              <span>Campinas / SP, Brasil</span>
+            </div>
+          </div>
+
+          <!-- map -->
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d71963.04485581098!2d-47.02446302691077!3d-22.934648517003914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1srua%20romeu%20chiminasso%20730%20valinhos!5e0!3m2!1spt-BR!2sbr!4v1755279531324!5m2!1spt-BR!2sbr"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </section>
+
+        <!-- End -->
+      </div>
+    </div>
+
+    <script>
+      // Word Transitions Effect
+      document.addEventListener("DOMContentLoaded", () => {
+        const roles = [
+          "Web Developer",
+          "Software Engineer",
+          "Full Stack Developer",
+        ];
+        const roleElement = document.getElementById("role");
+        let roleIndex = 0;
+        let letterIndex = 0;
+        let typingInterval;
+
+        function typeRole() {
+          roleElement.style.opacity = 0;
+
+          setTimeout(() => {
+            roleElement.textContent = "";
+            letterIndex = 0;
+
+            typingInterval = setInterval(() => {
+              if (letterIndex < roles[roleIndex].length) {
+                roleElement.textContent += roles[roleIndex].charAt(letterIndex);
+                letterIndex++;
+              } else {
+                clearInterval(typingInterval);
+                setTimeout(() => {
+                  roleIndex = (roleIndex + 1) % roles.length;
+                  typeRole();
+                }, 1000);
+              }
+            }, 150);
+
+            roleElement.style.opacity = 1;
+          }, 500);
+        }
+
+        // Start typing first role
+        typeRole();
+      });
+
+      // Project filter
+      document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".project-list li");
+        const projects = document.querySelectorAll(".project-box");
+
+        filterButtons.forEach((button) => {
+          button.addEventListener("click", () => {
+            // Remove a classe "active" de todos os botões
+            filterButtons.forEach((btn) => btn.classList.remove("active"));
+
+            // Adiciona a classe "active" ao botão clicado
+            button.classList.add("active");
+
+            // Obtém o filtro do botão
+            const filter = button.getAttribute("data-filter");
+
+            // Mostra ou oculta os projetos com base no filtro
+            projects.forEach((project) => {
+              if (
+                filter === "all" ||
+                project.getAttribute("data-category") === filter
+              ) {
+                project.style.display = "block";
+              } else {
+                project.style.display = "none";
+              }
+            });
+          });
+        });
+      });
+
+      // Dark light mode
+      document.addEventListener("DOMContentLoaded", function () {
+        const toggleButton = document.querySelector(".dark-light-btn");
+        const htmlElement = document.documentElement;
+
+        // Verifica o modo salvo
+        const currentMode = localStorage.getItem("mode");
+
+        if (currentMode === "light") {
+          htmlElement.classList.add("light-mode");
+          toggleButton.innerHTML = "<i class='fa-regular fa-moon'></i>";
+        } else {
+          toggleButton.innerHTML = "<i class='fa-regular fa-sun'></i>";
+        }
+
+        // Evento de clique no botão
+        toggleButton.addEventListener("click", function () {
+          htmlElement.classList.toggle("light-mode");
+
+          const isLightMode = htmlElement.classList.contains("light-mode");
+
+          // Atualiza o ícone
+          toggleButton.innerHTML = isLightMode
+            ? "<i class='fa-regular fa-moon'></i>"
+            : "<i class='fa-regular fa-sun'></i>";
+
+          // Salva no localStorage
+          localStorage.setItem("mode", isLightMode ? "light" : "dark");
+        });
+
+        // nav auto active on thier section
+        const sections = document.querySelectorAll("section");
+        const navLinks = document.querySelectorAll("nav ul li a");
+
+        function setActiveLink() {
+          let currentSection = "";
+
+          sections.forEach((section) => {
+            const sectionTop = section.offsetTop; 
+            const sectionHeight = section.offsetHeight; 
+
+            if (
+              window.scrollY >= sectionTop - sectionHeight / 3) {
+              currentSection = section.getAttribute("id"); 
+            }
+          });
+
+          navLinks.forEach((link) => {
+            link.classList.remove("active");
+          });
+
+          navLinks.forEach((link) => {
+            if (link.getAttribute("href").includes(currentSection)) {
+              link.classList.add("active");
+            }
+          });
+        }
+        window.addEventListener("scroll", setActiveLink);
+        window.addEventListener("load", setActiveLink);
+      });
+    </script>
+  </body>
+</html>

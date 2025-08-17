@@ -1,0 +1,38 @@
+Ícones
+https://fontawesome.com/search
+https://fontawesome.com/search?q=adress&ic=pro-plus-collection&o=r
+
+stop: 01:15:38
+
+01:20:30 - Não vou fazer
+Responsive breakpoints (nao vou usar)
+https://swiperjs.com/demos#responsive-breakpoints
+
+remover fundo:
+https://www.remove.bg/pt-br/upload
+
+01:42:30 - Não vou fazer
+AOS animation michalski (não vou usar)
+https://github.com/michalsnik/aos
+https://michalsnik.github.io/aos
+
+
+- github
+  https://github.com/souzamarcell
+  https://github.com/new
+  create: Pedro25
+  https://github.com/souzamarcell/Pedro25
+  git init
+  git branch -m main
+
+  SSH
+  git remote add origin git@github.com:souzamarcell/Pedro25.git
+  git remote -v
+
+  git add .
+  git commit -m "party 1.0.0 start project"
+  git push -u origin main
+
+  git push -u origin main --force
+
+  Enter passphrase for key '/c/Users/Marcell/.ssh/id_ed25519': J@
